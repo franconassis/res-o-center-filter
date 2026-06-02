@@ -1,0 +1,14 @@
+# DPF local checkout or builder symlink
+plugin/dpf
+
+# Build outputs
+plugin/bin/
+plugin/build/
+*.so
+*.o
+*.d
+
+# Editor and OS files
+.DS_Store
+.vscode/
+.idea/
